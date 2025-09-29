@@ -1,0 +1,182 @@
+/* remove thic comment to add @import font or CSS variables at the top of this file */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  min-width: 1000px;
+  max-width: 1400px;
+}
+
+/* Layout */
+
+section {
+  float: left;
+  width: 50%;
+}
+
+aside {
+  float: left;
+  width: 30%;
+}
+
+nav {
+  float: left;
+  width: 20%;
+}
+
+footer {
+  clear: both;
+}
+
+header, section, aside, nav, footer {
+  padding: 20px;
+}
+
+
+header, footer {
+  border-top: 5px solid #a66;
+  border-bottom: 5px solid #a66;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;700&display=swap');
+
+:root {
+  --primary-color: #a66;
+  --link-color: #a66;
+  --link-hover-color: #8a4d4d;
+  --link-active-color: #6a3636;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  font-family: 'Merriweather', serif;
+  font-size: 1.6rem;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+  word-spacing: 1px;
+}
+
+h1, h2 {
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 3.2rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+h2 {
+  font-size: 2.4rem;
+  margin: 2rem 0 1rem;
+}
+
+/* Paragraphs */
+p {
+  margin: 1.5rem 0;
+}
+
+section h2 + p {
+  text-indent: 1.25rem;
+}
+
+a {
+  color: var(--link-color);
+  text-decoration: underline;
+  outline: none;
+}
+
+a:visited {
+  color: var(--link-color);
+}
+
+a:hover,
+a:focus {
+  color: var(--link-hover-color);
+  text-decoration: none;
+}
+
+a:active {
+  color: var(--link-active-color);
+  background-color: #f0e6e6;
+}
+
+a[href^="http"]::after {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-left: 4px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23a66' d='M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.787 4.788-13.791 13.791 1.414 1.414 13.791-13.791 4.787 4.788v-10.988z'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+ul, ol {
+  margin: 1.5rem 0;
+  padding-left: 2rem;
+}
+
+li {
+  line-height: 1.6;
+  margin: 0.8rem 0;
+}
+
+ul li {
+  list-style-type: none;
+  position: relative;
+}
+
+ul li::before {
+  content: "▸";
+  color: var(--primary-color);
+  font-weight: bold;
+  display: inline-block;
+  width: 1em;
+  margin-left: -1em;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  margin: 0.5rem 0;
+}
+
+nav a {
+  display: block;
+  padding: 1rem 1.5rem;
+  text-decoration: none;
+  background-color: #f8f8f8;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: var(--primary-color);
+  color: white;
+  text-decoration: none;
+}
+
+nav a:active {
+  background-color: var(--link-active-color);
+  color: white;
+}
+
+footer {
+  text-align: center;
+  font-size: 1.4rem;
+  color: #666;
+}
